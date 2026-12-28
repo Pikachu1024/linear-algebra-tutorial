@@ -60,7 +60,8 @@
 │   ├── index.html
 │   ├── app.js
 │   ├── style.css
-│   └── data.js                  # 由 scripts/build.py 自动生成
+│   ├── data.js                  # 由 scripts/build.py 自动生成
+│   └── vendor/mathjax/          # 本地内置 MathJax，离线渲染公式
 └── scripts/
     └── build.py                 # 把 content/ 与 questions/ 构建为 html/data.js
 ```
@@ -85,7 +86,7 @@
    - **错题本**：答错的题自动加入，重新做对后可移除；
    - 学习与答题进度保存在浏览器 `localStorage` 中，可随时重置。
 
-> 公式由 CDN 加载的 MathJax 渲染，首次打开需要联网；如需完全离线使用，可将 MathJax 下载到本地并修改 `html/index.html` 中的脚本地址。
+> 公式由随仓库内置的本地 MathJax（`html/vendor/mathjax/`）渲染，无需联网；直接双击 `html/index.html` 或通过本地服务打开都可以正常显示公式。
 
 ### 内容编写约定
 
