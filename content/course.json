@@ -1,0 +1,13 @@
+{
+  "title": "线性代数学习平台",
+  "subtitle": "同济大学《工程数学 线性代数（第六版）》系统学习与刷题",
+  "textbook": "同济大学数学系 编《工程数学 线性代数（第六版）》，高等教育出版社，2014",
+  "chapters": [
+    { "num": 1, "slug": "ch01", "title": "行列式", "pages": "p.1–23", "hours": 12 },
+    { "num": 2, "slug": "ch02", "title": "矩阵及其运算", "pages": "p.24–55", "hours": 14 },
+    { "num": 3, "slug": "ch03", "title": "矩阵的初等变换与线性方程组", "pages": "p.56–80", "hours": 11 },
+    { "num": 4, "slug": "ch04", "title": "向量组的线性相关性", "pages": "p.81–113", "hours": 15 },
+    { "num": 5, "slug": "ch05", "title": "相似矩阵及二次型", "pages": "p.114–141", "hours": 17 },
+    { "num": 6, "slug": "ch06", "title": "线性空间与线性变换", "pages": "p.142–159", "hours": 12 }
+  ]
+}

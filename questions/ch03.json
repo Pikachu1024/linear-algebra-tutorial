@@ -1,0 +1,291 @@
+{
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "ch03-s1-kp1-01",
+      "chapter": 3,
+      "section": 1,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "下列对矩阵的行变换中，不属于初等行变换的是（ ）。",
+      "options": [
+        "$r_1\\leftrightarrow r_2$",
+        "$r_1\\times3$",
+        "$r_1+2r_2$",
+        "$r_1\\times0$"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "初等倍乘变换要求乘数 $k\\ne0$；把某一行乘以 $0$ 会丢失信息，不是初等变换。交换、倍乘非零数、倍加都是初等行变换。"
+    },
+    {
+      "id": "ch03-s1-kp1-02",
+      "chapter": 3,
+      "section": 1,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "两个同型矩阵 $A,B$ 等价是指（ ）。",
+      "options": [
+        "存在可逆矩阵 $P,Q$，使 $PAQ=B$",
+        "$A=B$",
+        "存在可逆矩阵 $P$，使 $AP=B$",
+        "$A$ 与 $B$ 的迹相等"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "矩阵等价的定义是：存在可逆矩阵 $P,Q$，使 $PAQ=B$，等价于经有限次初等变换把 $A$ 变为 $B$。"
+    },
+    {
+      "id": "ch03-s1-kp2-01",
+      "chapter": 3,
+      "section": 1,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "下列关于行最简形矩阵的说法正确的是（ ）。",
+      "options": [
+        "行最简形的主元可以是任意非零数",
+        "行最简形要求每个非零行主元为 $1$，且主元所在列其余元素全为 $0$",
+        "行阶梯形一定就是行最简形",
+        "行最简形的元素只能是 $0$ 或 $1$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "行最简形要求是行阶梯形，且每个非零行的主元为 $1$，主元所在列的其他元素均为 $0$。"
+    },
+    {
+      "id": "ch03-s1-kp3-01",
+      "chapter": 3,
+      "section": 1,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "对矩阵 $A$ 施行一次初等行变换，相当于在 $A$ 的（ ）乘以相应的初等矩阵。",
+      "options": [
+        "左边",
+        "右边",
+        "上方",
+        "转置"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "左乘初等矩阵对应初等行变换，右乘初等矩阵对应初等列变换。"
+    },
+    {
+      "id": "ch03-s1-kp3-02",
+      "chapter": 3,
+      "section": 1,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "用初等行变换求可逆矩阵 $A$ 的逆矩阵时，把 $(A\\mid E)$ 化为（ ）。",
+      "options": [
+        "$(E\\mid A^{-1})$",
+        "$(A^{-1}\\mid E)$",
+        "$(E\\mid A)$",
+        "$(A\\mid A^T)$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "对 $(A\\mid E)$ 作初等行变换，把左边化为 $E$，右边 $E$ 就变成了 $A^{-1}$，即 $(E\\mid A^{-1})$。"
+    },
+    {
+      "id": "ch03-s2-kp1-01",
+      "chapter": 3,
+      "section": 2,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "$3$ 阶方阵 $A$ 的秩 $R(A)=3$ 的充要条件是（ ）。",
+      "options": [
+        "$|A|\\ne0$",
+        "$|A|=0$",
+        "$|A|=1$",
+        "$R(A^T)\\le2$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "$n$ 阶方阵满秩 $\\iff R(A)=n\\iff|A|\\ne0\\iff A$ 可逆。"
+    },
+    {
+      "id": "ch03-s2-kp1-02",
+      "chapter": 3,
+      "section": 2,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $A$ 为 $4\\times5$ 矩阵，则 $R(A)$ 的最大可能值是（ ）。",
+      "options": [
+        "4",
+        "5",
+        "9",
+        "20"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "$R(A)\\le\\min(m,n)=\\min(4,5)=4$。"
+    },
+    {
+      "id": "ch03-s2-kp2-01",
+      "chapter": 3,
+      "section": 2,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "矩阵 $A=\\begin{pmatrix}1&2&-1\\\\2&4&-2\\\\3&6&-3\\end{pmatrix}$ 的秩为 ____。",
+      "answer": [
+        "1"
+      ],
+      "explanation": "作 $r_2-2r_1$、$r_3-3r_1$ 得第二、三行全为零，非零行只有 1 行，故 $R(A)=1$。"
+    },
+    {
+      "id": "ch03-s2-kp3-01",
+      "chapter": 3,
+      "section": 2,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $A$ 为 $3\\times4$ 矩阵且 $R(A)=2$，则 $R(A^T)=$（ ）。",
+      "options": [
+        "$0$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "$R(A^T)=R(A)=2$。"
+    },
+    {
+      "id": "ch03-s2-kp3-02",
+      "chapter": 3,
+      "section": 2,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $A,B$ 为同阶方阵，则下列关系一定成立的是（ ）。",
+      "options": [
+        "$R(AB)\\le\\min\\{R(A),R(B)\\}$",
+        "$R(A+B)=R(A)+R(B)$",
+        "$R(AB)=\\min\\{R(A),R(B)\\}$",
+        "$R(A-B)=R(A)-R(B)$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "秩的乘积不等式：$R(AB)\\le\\min\\{R(A),R(B)\\}$；加法只有 $R(A+B)\\le R(A)+R(B)$，不一定取等号。"
+    },
+    {
+      "id": "ch03-s3-kp1-01",
+      "chapter": 3,
+      "section": 3,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "$n$ 元线性方程组 $Ax=b$ 有解的充分必要条件是（ ）。",
+      "options": [
+        "$R(A)=R(A\\mid b)$",
+        "$R(A)<R(A\\mid b)$",
+        "$R(A)=n$",
+        "$R(A)=0$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "定理：$Ax=b$ 有解 $\\iff R(A)=R(A\\mid b)$。"
+    },
+    {
+      "id": "ch03-s3-kp1-02",
+      "chapter": 3,
+      "section": 3,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "$n$ 元齐次线性方程组 $Ax=0$ 有非零解的充分必要条件是（ ）。",
+      "options": [
+        "$R(A)<n$",
+        "$R(A)=n$",
+        "$R(A)>n$",
+        "$R(A)=0$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "齐次方程组总有零解；有非零解 $\\iff$ 解不唯一 $\\iff R(A)<n$。"
+    },
+    {
+      "id": "ch03-s3-kp2-01",
+      "chapter": 3,
+      "section": 3,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "方程组 $\\begin{cases}x+y=5,\\\\ 2x-y=4\\end{cases}$ 的解中 $x=$ ____。",
+      "answer": [
+        "3"
+      ],
+      "explanation": "两式相加得 $3x=9$，故 $x=3$，进而 $y=2$。"
+    },
+    {
+      "id": "ch03-s3-kp2-02",
+      "chapter": 3,
+      "section": 3,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $A$ 为 $3\\times5$ 矩阵，且 $R(A)=R(A,b)=2$，则 $Ax=b$ 的通解中含自由未知量的个数为（ ）。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "自由未知量个数为 $n-R(A)=5-2=3$。"
+    },
+    {
+      "id": "ch03-s3-kp2-03",
+      "chapter": 3,
+      "section": 3,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "若线性方程组的增广矩阵化为 $\\left(\\begin{array}{ccc|c}1&0&2&1\\\\0&1&-1&2\\\\0&0&0&0\\end{array}\\right)$，则其通解中自由未知量的个数为 ____。",
+      "answer": [
+        "1"
+      ],
+      "explanation": "未知量个数 $n=3$，$R(A)=R(A,b)=2$，自由未知量个数为 $3-2=1$（取 $x_3$）。"
+    },
+    {
+      "id": "ch03-s3-kp3-01",
+      "chapter": 3,
+      "section": 3,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "矩阵方程 $AX=B$ 有解的充分必要条件是（ ）。",
+      "options": [
+        "$R(A)=R(A,B)$",
+        "$R(A)=R(B)$",
+        "$R(A)+R(B)=R(A,B)$",
+        "$A$ 可逆"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "把 $B$ 的列并入 $A$，$AX=B$ 有解 $\\iff R(A)=R(A,B)$。"
+    }
+  ]
+}

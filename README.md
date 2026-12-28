@@ -5,7 +5,7 @@
 - **教材**：同济大学数学系 编《工程数学 线性代数（第六版）》，高等教育出版社，2014（ISBN 978-7-04-039661-4）
 - **参考**：《线性代数附册 学习辅导与习题全解（同济·第六版）》（仅用于核对答案与思路）
 - **范围**：第 1–6 章共 30 节（第六章带 `*`，本大纲完整深入学）
-- **预计学时**：约 85 学时（含每章综合小测与应用专题）
+- **预计学时**：约 85 学时（小节内容 65 学时 + 每章综合小测与应用专题 16 学时 + 总复盘 4 学时）
 - **节奏**：自由节奏，不绑定周数；完成一个小节里程碑再进入下一个
 
 ---
@@ -41,24 +41,58 @@
 
 ---
 
-## 二、仓库结构规划
+## 二、仓库结构
 
 ```text
 .
-├── README.md                    # 本大纲与总进度
-├── notes/                       # 分章笔记（按节组织）
-│   ├── ch01-determinants.md
-│   ├── ch02-matrices.md
-│   ├── ch03-elementary-ops-linear-systems.md
-│   ├── ch04-vector-sets.md
-│   ├── ch05-similarity-quadratic-forms.md
-│   └── ch06-linear-spaces.md
-├── exercises/                   # 每节精选习题、章节小测、错题清单
-├── applications/                # 应用专题（数学推导 + 可选代码）
-└── assets/                      # 图片等资源
+├── README.md                    # 本大纲、学习进度与平台使用说明
+├── content/                     # Markdown 教程（按章分目录、按节一个文件）
+│   ├── course.json              # 课程元信息、章节目录
+│   ├── ch01/s01.md … s05.md
+│   ├── ch02/s01.md … s05.md
+│   ├── ch03/s01.md … s03.md
+│   ├── ch04/s01.md … s05.md
+│   ├── ch05/s01.md … s07.md
+│   └── ch06/s01.md … s05.md
+├── questions/                   # 按章组织的小节题库（JSON）
+│   └── ch01.json … ch06.json
+├── html/                        # HTML 学习 + 刷题平台
+│   ├── index.html
+│   ├── app.js
+│   ├── style.css
+│   └── data.js                  # 由 scripts/build.py 自动生成
+└── scripts/
+    └── build.py                 # 把 content/ 与 questions/ 构建为 html/data.js
 ```
 
 > 教材与习题全解的 PDF 仅本地参考，不纳入公开仓库。
+
+### 使用 HTML 学习平台
+
+1. 生成数据（修改 Markdown 或题库后都要重新执行）：
+   ```bash
+   python3 scripts/build.py
+   ```
+2. 直接用浏览器打开 `html/index.html`，或在仓库根目录启动本地服务：
+   ```bash
+   python3 -m http.server 8765
+   # 打开 http://127.0.0.1:8765/html/
+   ```
+3. 平台功能：
+   - **首页**：查看各章各节学时、题目数、学习进度；
+   - **学习视图**：按「知识点」阅读每节内容，左侧可切换知识点；
+   - **刷题视图**：支持单选、多选、填空，可按知识点筛选、乱序抽题；提交后即时批改并给出解析；
+   - **错题本**：答错的题自动加入，重新做对后可移除；
+   - 学习与答题进度保存在浏览器 `localStorage` 中，可随时重置。
+
+> 公式由 CDN 加载的 MathJax 渲染，首次打开需要联网；如需完全离线使用，可将 MathJax 下载到本地并修改 `html/index.html` 中的脚本地址。
+
+### 内容编写约定
+
+- Markdown 教程每节一个文件，文件名 `content/chNN/sNN.md`，需包含 frontmatter（`chapter`、`section`、`title`、`pages`、`hours`）。
+- 每个知识点用二级标题 `## 知识点 N｜知识点名称`，构建时会生成知识点导航锚点和筛选项。
+- 题库文件 `questions/chNN.json`，题目字段：`id`、`chapter`、`section`、`kp`、`type`（`single` / `multi` / `fill`）、`difficulty`、`stem`、`options`（选择题）、`answer`（选择题为正确选项下标数组，填空题为可接受答案字符串数组）、`explanation`。
+- 答案、解析中的公式同样使用 `$...$` / `$$...$$` 包裹，避免额外的 Markdown 转义问题。
 
 ---
 

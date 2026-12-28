@@ -1,0 +1,402 @@
+{
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "ch04-s1-kp1-01",
+      "chapter": 4,
+      "section": 1,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "向量 $b$ 能由向量组 $a_1,\\dots,a_m$ 线性表示的充分必要条件是（ ）。",
+      "options": [
+        "$R(A)=R(A,b)$",
+        "$R(A)<R(A,b)$",
+        "$R(A)=0$",
+        "$b=0$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "令 $A=(a_1,\\dots,a_m)$，则 $b$ 可由 $A$ 线性表示 $\\iff$ 方程组 $Ax=b$ 有解 $\\iff R(A)=R(A,b)$。"
+    },
+    {
+      "id": "ch04-s1-kp1-02",
+      "chapter": 4,
+      "section": 1,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "设 $a_1=(1,0)^T,a_2=(0,1)^T,b=(2,3)^T$，则 $b$ 用 $a_1,a_2$ 线性表示为 $b=$ ____ $a_1+$ ____ $a_2$。（依次填两个系数，用逗号分隔，如 1,2）",
+      "answer": [
+        "2,3",
+        "2，3"
+      ],
+      "explanation": "显然 $b=2a_1+3a_2$；由于 $a_1,a_2$ 是 $\\mathbb R^2$ 的标准基，表示系数就是坐标 $(2,3)$。"
+    },
+    {
+      "id": "ch04-s1-kp2-01",
+      "chapter": 4,
+      "section": 1,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设向量组 $A$ 与 $B$ 等价，则下列条件中不是等价充要条件的是（ ）。",
+      "options": [
+        "$A$ 能由 $B$ 线性表示且 $B$ 能由 $A$ 线性表示",
+        "$R(A)=R(B)=R(A,B)$",
+        "$R(A)=R(B)$ 且 $R(A,B)=R(A)$",
+        "$R(A)=R(B)$"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "两向量组等价的充要条件是 $R(A)=R(B)=R(A,B)$，或者它们能互相线性表示；仅 $R(A)=R(B)$ 不能保证两组互相表示（如 $\\mathbb R^2$ 中两个不同的基）。"
+    },
+    {
+      "id": "ch04-s1-kp2-02",
+      "chapter": 4,
+      "section": 1,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "若向量组 $B$ 能由向量组 $A$ 线性表示，则（ ）。",
+      "options": [
+        "$R(B)\\le R(A)$",
+        "$R(B)\\ge R(A)$",
+        "$R(B)=R(A)$",
+        "$R(B)=0$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "定理3：$B$ 能由 $A$ 线性表示，则 $R(B)\\le R(A)$。"
+    },
+    {
+      "id": "ch04-s2-kp1-01",
+      "chapter": 4,
+      "section": 2,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "下列向量组中，一定线性相关的是（ ）。",
+      "options": [
+        "单个非零向量",
+        "两个分量不成比例的向量",
+        "含有零向量的向量组",
+        "线性无关组的任意部分组"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "含有零向量的向量组一定线性相关；其余情形未必：两个非零且不成比例的向量线性无关。"
+    },
+    {
+      "id": "ch04-s2-kp1-02",
+      "chapter": 4,
+      "section": 2,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "$3$ 个 $2$ 维向量一定（ ）。",
+      "options": [
+        "线性无关",
+        "线性相关",
+        "可能无关",
+        "以上都不对"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "$m$ 个 $n$ 维向量当 $m>n$ 时必线性相关；这里 $3>2$。"
+    },
+    {
+      "id": "ch04-s2-kp2-01",
+      "chapter": 4,
+      "section": 2,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $A$ 为 $n\\times m$ 矩阵，其 $m$ 个列向量记为 $a_1,\\dots,a_m$，则 $a_1,\\dots,a_m$ 线性无关的充分必要条件是（ ）。",
+      "options": [
+        "$R(A)<m$",
+        "$R(A)=m$",
+        "$R(A)=n$",
+        "$|A|=0$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "定理4：$m$ 个列向量线性相关 $\\iff R(A)<m$；线性无关 $\\iff R(A)=m$。"
+    },
+    {
+      "id": "ch04-s2-kp2-02",
+      "chapter": 4,
+      "section": 2,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "若向量组 $a_1,a_2,a_3$ 线性无关，则下列说法正确的是（ ）。",
+      "options": [
+        "$a_1,a_2$ 线性无关",
+        "$a_1,a_2,a_3,a_4$ 一定线性无关",
+        "$2a_1,a_2,a_3$ 一定线性相关",
+        "$a_1,a_2,a_3$ 中必有一个向量是其余向量的线性组合"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "线性无关组的任意部分组都线性无关；添加向量可能仍无关，也可能相关；整体无关不能推出整体加向量仍无关。"
+    },
+    {
+      "id": "ch04-s2-kp2-03",
+      "chapter": 4,
+      "section": 2,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "当 $t=$ ____ 时，向量组 $a_1=(1,1,1)^T,a_2=(1,2,3)^T,a_3=(1,3,t)^T$ 线性相关。",
+      "answer": [
+        "5"
+      ],
+      "explanation": "三向量线性相关 $\\iff\\det(a_1,a_2,a_3)=0$。计算得行列式 $=t-5$，令其为 $0$ 得 $t=5$。"
+    },
+    {
+      "id": "ch04-s3-kp1-01",
+      "chapter": 4,
+      "section": 3,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "关于向量组的最大线性无关组，下列说法正确的是（ ）。",
+      "options": [
+        "最大无关组是唯一的",
+        "最大无关组可能不唯一，但所含向量个数唯一",
+        "线性无关的向量组没有最大无关组",
+        "含零向量的向量组秩为 1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "最大无关组一般不唯一，但所含向量个数（秩）唯一；线性无关组自身是最大无关组。"
+    },
+    {
+      "id": "ch04-s3-kp1-02",
+      "chapter": 4,
+      "section": 3,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "向量组 $a_1=(1,0,0)^T,a_2=(0,1,0)^T,a_3=(1,1,0)^T$ 的秩为 ____。",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$a_1,a_2$ 线性无关，而 $a_3=a_1+a_2$，故最大无关组含 2 个向量，秩为 2。"
+    },
+    {
+      "id": "ch04-s3-kp2-01",
+      "chapter": 4,
+      "section": 3,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "矩阵 $A$ 的秩与其列向量组的秩、行向量组的秩的关系是（ ）。",
+      "options": [
+        "三者相等",
+        "等于列秩但不一定等于行秩",
+        "等于行秩但不一定等于列秩",
+        "列秩与行秩之和等于矩阵的秩"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "定理6：矩阵的秩等于它的列向量组的秩，也等于它的行向量组的秩。"
+    },
+    {
+      "id": "ch04-s3-kp2-02",
+      "chapter": 4,
+      "section": 3,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "把矩阵的列向量组作初等行变换化为行最简形，主元位于第 $1,3$ 列，则原列向量组的一个最大无关组是第 ____ 个与第 ____ 个列向量。（填两个数字，用逗号分隔）",
+      "answer": [
+        "1,3",
+        "1，3"
+      ],
+      "explanation": "初等行变换不改变列向量间的线性关系，行最简形的主元列对应原列向量组的一个最大无关组，故为第 1、3 列。"
+    },
+    {
+      "id": "ch04-s4-kp1-01",
+      "chapter": 4,
+      "section": 4,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $A$ 为 $m\\times n$ 矩阵且 $R(A)=r$，则齐次方程组 $Ax=0$ 的一个基础解系含（ ）个向量。",
+      "options": [
+        "$r$",
+        "$m-r$",
+        "$n-r$",
+        "$n$"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "定理7：$Ax=0$ 的解集秩为 $n-r$，基础解系含 $n-r$ 个向量。"
+    },
+    {
+      "id": "ch04-s4-kp1-02",
+      "chapter": 4,
+      "section": 4,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "齐次方程组 $\\begin{cases}x_1+x_2-x_3=0,\\\\ 2x_1+x_2+x_3=0\\end{cases}$ 的基础解系可取为 $\\xi=(-2,3,1)^T$，则其通解为 $x=c\\xi$；当 $c=2$ 时解向量的第三个分量为 ____。",
+      "answer": [
+        "2"
+      ],
+      "explanation": "通解 $x=c(-2,3,1)^T$，$c=2$ 时 $x=(-4,6,2)^T$，第三个分量为 $2$。"
+    },
+    {
+      "id": "ch04-s4-kp2-01",
+      "chapter": 4,
+      "section": 4,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $\\eta_1,\\eta_2$ 是非齐次方程组 $Ax=b$ 的解，$\\xi$ 是对应齐次方程组 $Ax=0$ 的解，则下列结论正确的是（ ）。",
+      "options": [
+        "$\\eta_1-\\eta_2$ 是 $Ax=0$ 的解",
+        "$\\eta_1+\\eta_2$ 是 $Ax=b$ 的解",
+        "$\\xi+\\eta_1$ 是 $Ax=0$ 的解",
+        "$\\eta_1-\\xi$ 是 $Ax=0$ 的解"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "$\\eta_1-\\eta_2$ 是齐次方程组的解，$\\eta_1+\\xi$ 仍是非齐次方程组的解；$\\eta_1+\\eta_2$ 一般不是 $Ax=b$ 的解（$A(\\eta_1+\\eta_2)=2b$）。"
+    },
+    {
+      "id": "ch04-s4-kp2-02",
+      "chapter": 4,
+      "section": 4,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "非齐次方程组 $Ax=b$ 的通解结构为（ ）。",
+      "options": [
+        "齐次方程组的通解",
+        "一个特解 + 对应齐次方程组的通解",
+        "两个特解之和",
+        "基础解系的线性组合"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "非齐次通解 = 一个特解 + 对应齐次方程组的通解。"
+    },
+    {
+      "id": "ch04-s4-kp2-03",
+      "chapter": 4,
+      "section": 4,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "已知 $Ax=b$ 的一个特解为 $\\eta^*=(3,-2,0)^T$，对应齐次方程组的基础解系为 $\\xi=(-2,3,1)^T$，则通解中当 $c=1$ 时解的第一个分量为 ____。",
+      "answer": [
+        "1"
+      ],
+      "explanation": "通解 $x=(3,-2,0)^T+c(-2,3,1)^T$，$c=1$ 时 $x=(1,1,1)^T$，第一个分量为 $1$。"
+    },
+    {
+      "id": "ch04-s5-kp1-01",
+      "chapter": 4,
+      "section": 5,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $V$ 是 $n$ 维向量的非空集合，则 $V$ 构成向量空间的充要条件是（ ）。",
+      "options": [
+        "$V$ 中任意两个向量可以相加",
+        "$V$ 对向量的加法及数乘两种运算封闭",
+        "$V$ 含有零向量",
+        "$V$ 中向量个数有限"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "向量空间要求对向量加法及数乘两种运算都封闭。"
+    },
+    {
+      "id": "ch04-s5-kp1-02",
+      "chapter": 4,
+      "section": 5,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "下列集合中，不是 $\\mathbb R^2$ 的子空间的是（ ）。",
+      "options": [
+        "$\\{(0,0)\\}$",
+        "$\\{(x,0)\\mid x\\in\\mathbb R\\}$",
+        "$\\{(x_1,x_2)\\mid x_1x_2=0\\}$",
+        "$\\{(x,2x)\\mid x\\in\\mathbb R\\}$"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "集合 $\\{(x_1,x_2)\\mid x_1x_2=0\\}$ 是两条坐标轴的并，对加法不封闭：$(1,0)+(0,1)=(1,1)$ 不属于该集合；其余都是子空间（直线过原点或零空间、全空间）。"
+    },
+    {
+      "id": "ch04-s5-kp2-01",
+      "chapter": 4,
+      "section": 5,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "向量空间 $\\mathbb R^3$ 的维数为（ ）。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "无穷大"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "$\\mathbb R^n$ 的基 $e_1,\\dots,e_n$ 含 $n$ 个向量，故 $\\mathbb R^3$ 的维数为 $3$。"
+    },
+    {
+      "id": "ch04-s5-kp2-02",
+      "chapter": 4,
+      "section": 5,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "向量 $x=(3,5)^T$ 在基 $a_1=(1,1)^T,a_2=(1,2)^T$ 下的坐标为 $(1,a)^T$，则 $a=$ ____。",
+      "answer": [
+        "2"
+      ],
+      "explanation": "解 $\\lambda_1a_1+\\lambda_2a_2=x$：$\\lambda_1+\\lambda_2=3$，$\\lambda_1+2\\lambda_2=5$，得 $\\lambda_2=2$，故 $a=2$。"
+    },
+    {
+      "id": "ch04-s5-kp2-03",
+      "chapter": 4,
+      "section": 5,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "齐次方程组 $Ax=0$（$A$ 为 $m\\times n$ 矩阵，$R(A)=r$）的解空间维数为（ ）。",
+      "options": [
+        "$r$",
+        "$n-r$",
+        "$m-r$",
+        "$n$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "解空间的基是基础解系，含 $n-r$ 个向量，故解空间维数为 $n-r$。"
+    }
+  ]
+}

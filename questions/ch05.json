@@ -1,0 +1,637 @@
+{
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "ch05-s1-kp1-01",
+      "chapter": 5,
+      "section": 1,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "向量 $x=(1,2,-2)^T$ 的长度 $\\|x\\|=$ ____。",
+      "answer": [
+        "3"
+      ],
+      "explanation": "$\\|x\\|=\\sqrt{1^2+2^2+(-2)^2}=\\sqrt9=3$。"
+    },
+    {
+      "id": "ch05-s1-kp1-02",
+      "chapter": 5,
+      "section": 1,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "向量 $x=(1,0,1)^T$ 与 $y=(1,1,0)^T$ 的内积为（ ）。",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "$-1$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "$[x,y]=1\\times1+0\\times1+1\\times0=1$；内积不为 $0$，因此不正交。"
+    },
+    {
+      "id": "ch05-s1-kp2-01",
+      "chapter": 5,
+      "section": 1,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "施密特正交化中，由 $a_1,a_2$ 得到 $b_1,b_2$ 的公式为 $b_1=a_1$，$b_2=$（ ）。",
+      "options": [
+        "$a_2-\\frac{[a_2,b_1]}{[b_1,b_2]}b_1$",
+        "$a_2-\\frac{[a_2,b_1]}{[b_1,b_1]}b_1$",
+        "$a_2+\\frac{[a_2,b_1]}{[b_1,b_1]}b_1$",
+        "$a_2-\\frac{[a_1,a_2]}{[a_2,a_2]}a_1$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "把 $a_2$ 在 $b_1$ 上的投影分量减去：$b_2=a_2-\\frac{[a_2,b_1]}{[b_1,b_1]}b_1$，这样 $b_2\\perp b_1$。"
+    },
+    {
+      "id": "ch05-s1-kp2-02",
+      "chapter": 5,
+      "section": 1,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "关于正交向量组，下列说法正确的是（ ）。",
+      "options": [
+        "任意线性无关的向量组都两两正交",
+        "两两正交的非零向量组一定线性无关",
+        "正交向量组中可以含有零向量",
+        "两两正交的向量组一定线性相关"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "两两正交的非零向量组一定线性无关；但一组线性无关的向量未必两两正交（需要施密特正交化）。"
+    },
+    {
+      "id": "ch05-s1-kp3-01",
+      "chapter": 5,
+      "section": 1,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "若 $P$ 为正交矩阵，则 $P$ 满足（ ）。",
+      "options": [
+        "$P^TP=O$",
+        "$P^TP=E$",
+        "$P^T=-P$",
+        "$P^2=E$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "正交矩阵的定义：$P^TP=E$，等价于 $P^{-1}=P^T$。"
+    },
+    {
+      "id": "ch05-s1-kp3-02",
+      "chapter": 5,
+      "section": 1,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "正交变换 $y=Px$ 保持向量 $x$ 的（ ）不变。",
+      "options": [
+        "长度",
+        "方向",
+        "各个分量",
+        "第一个分量"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "正交变换保持内积：$[Px,Px]=x^TP^TPx=x^Tx$，从而保持长度与夹角不变。"
+    },
+    {
+      "id": "ch05-s2-kp1-01",
+      "chapter": 5,
+      "section": 2,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "$n$ 阶方阵 $A$ 的特征值是方程（ ）的根。",
+      "options": [
+        "$|A|=0$",
+        "$|A-\\lambda E|=0$",
+        "$|A-\\lambda E|=1$",
+        "$Ax=\\lambda E$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "由 $Ax=\\lambda x$ 得 $(A-\\lambda E)x=0$ 有非零解，故 $|A-\\lambda E|=0$。"
+    },
+    {
+      "id": "ch05-s2-kp1-02",
+      "chapter": 5,
+      "section": 2,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "设 $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$，则 $A$ 的特征值分别为 ____ 和 ____。（从小到大填写，用逗号分隔）",
+      "answer": [
+        "1,3",
+        "1，3"
+      ],
+      "explanation": "$|A-\\lambda E|=(2-\\lambda)^2-1=(\\lambda-1)(\\lambda-3)=0$，得 $\\lambda=1,3$。"
+    },
+    {
+      "id": "ch05-s2-kp2-01",
+      "chapter": 5,
+      "section": 2,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "设 $3$ 阶矩阵 $A$ 的特征值为 $1,2,-3$，则 $|A|=$ ____。",
+      "answer": [
+        "-6"
+      ],
+      "explanation": "特征值之积等于行列式：$|A|=1\\times2\\times(-3)=-6$。"
+    },
+    {
+      "id": "ch05-s2-kp2-02",
+      "chapter": 5,
+      "section": 2,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "若 $\\lambda$ 是可逆矩阵 $A$ 的特征值，则 $A^{-1}$ 的属于同一特征向量的特征值为（ ）。",
+      "options": [
+        "$\\lambda$",
+        "$\\lambda^{-1}$",
+        "$-\\lambda$",
+        "$\\lambda^2$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "由 $Ax=\\lambda x$ 两边左乘 $A^{-1}$ 得 $x=\\lambda A^{-1}x$，故 $A^{-1}x=\\lambda^{-1}x$。"
+    },
+    {
+      "id": "ch05-s2-kp2-03",
+      "chapter": 5,
+      "section": 2,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $\\lambda_1\\ne\\lambda_2$ 是方阵 $A$ 的两个不同特征值，$p_1,p_2$ 是对应的特征向量，则（ ）。",
+      "options": [
+        "$p_1,p_2$ 线性无关",
+        "$p_1,p_2$ 线性相关",
+        "$p_1=p_2$",
+        "$p_1,p_2$ 一定正交"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "定理：属于不同特征值的特征向量线性无关，故 $p_1,p_2$ 线性无关。"
+    },
+    {
+      "id": "ch05-s3-kp1-01",
+      "chapter": 5,
+      "section": 3,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $A\\sim B$，则下列各项中不一定相同的是（ ）。",
+      "options": [
+        "特征值",
+        "行列式",
+        "迹",
+        "特征向量"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "相似矩阵有相同的特征值、行列式、迹、秩；但对应的特征向量一般不同（$B=P^{-1}AP$ 的特征向量与 $A$ 的特征向量相差 $P^{-1}$）。"
+    },
+    {
+      "id": "ch05-s3-kp1-02",
+      "chapter": 5,
+      "section": 3,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "已知 $A\\sim B$，且 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$，则 $\\operatorname{tr}(B)=$ ____。",
+      "answer": [
+        "5"
+      ],
+      "explanation": "相似保持迹：$\\operatorname{tr}(B)=\\operatorname{tr}(A)=1+4=5$。"
+    },
+    {
+      "id": "ch05-s3-kp2-01",
+      "chapter": 5,
+      "section": 3,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "$n$ 阶矩阵 $A$ 可对角化的充分必要条件是（ ）。",
+      "options": [
+        "$A$ 有 $n$ 个特征值（计重数）",
+        "$A$ 有 $n$ 个线性无关的特征向量",
+        "$|A|\\ne0$",
+        "$A$ 为对称矩阵"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "定理：$A$ 与对角矩阵相似 $\\iff A$ 有 $n$ 个线性无关的特征向量。"
+    },
+    {
+      "id": "ch05-s3-kp2-02",
+      "chapter": 5,
+      "section": 3,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "若 $3$ 阶矩阵 $A$ 的特征值为 $1,2,3$，则（ ）。",
+      "options": [
+        "$A$ 一定可与对角矩阵相似",
+        "$A$ 一定不可对角化",
+        "$A$ 一定是正交矩阵",
+        "$A$ 一定是单位矩阵"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "特征值互不相同，由推论知 $A$ 一定可与对角矩阵相似。"
+    },
+    {
+      "id": "ch05-s3-kp2-03",
+      "chapter": 5,
+      "section": 3,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "矩阵 $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$ 是否可对角化？",
+      "options": [
+        "可以，有 2 个线性无关特征向量",
+        "不可以，只有 1 个线性无关特征向量",
+        "可以，因为它可逆",
+        "无法判断"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "$A$ 只有一个特征值 $\\lambda=1$（二重），但 $R(A-E)=R\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}=1$，线性无关特征向量只有 $2-1=1$ 个，少于 $2$，故不可对角化。"
+    },
+    {
+      "id": "ch05-s3-kp2-04",
+      "chapter": 5,
+      "section": 3,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "设 $A=P\\operatorname{diag}(2,3)P^{-1}$，则 $A^2$ 的特征值为 $4$ 和 ____。",
+      "answer": [
+        "9"
+      ],
+      "explanation": "$A=P\\Lambda P^{-1}\\Rightarrow A^2=P\\Lambda^2P^{-1}$，$\\Lambda^2=\\operatorname{diag}(4,9)$，故另一特征值为 $9$。"
+    },
+    {
+      "id": "ch05-s4-kp1-01",
+      "chapter": 5,
+      "section": 4,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $A$ 为实对称矩阵，$\\lambda_1\\ne\\lambda_2$ 是它的两个特征值，对应的特征向量分别为 $p_1,p_2$，则（ ）。",
+      "options": [
+        "$p_1,p_2$ 线性相关",
+        "$p_1,p_2$ 相互正交",
+        "$p_1,p_2$ 成比例",
+        "$p_1=p_2$"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "实对称矩阵属于不同特征值的特征向量相互正交：$p_1^Tp_2=0$。"
+    },
+    {
+      "id": "ch05-s4-kp1-02",
+      "chapter": 5,
+      "section": 4,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "实对称矩阵的特征值（ ）。",
+      "options": [
+        "都是实数",
+        "都是非负实数",
+        "都是正数",
+        "一定是非实复数"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "实对称矩阵的特征值都是实数；但不一定非负或为正（例如 $\\operatorname{diag}(-1,-2)$ 是实对称矩阵，特征值为负）。"
+    },
+    {
+      "id": "ch05-s4-kp1-03",
+      "chapter": 5,
+      "section": 4,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "实对称矩阵 $A$ 的特征值为 $2,2,3$，则它一定有 ____ 个线性无关的特征向量。",
+      "answer": [
+        "3"
+      ],
+      "explanation": "实对称矩阵一定可对角化，对每个重特征值也有重数个线性无关特征向量，因此总有 $3$ 个线性无关的特征向量。"
+    },
+    {
+      "id": "ch05-s4-kp2-01",
+      "chapter": 5,
+      "section": 4,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $A$ 为实对称矩阵，则下列说法不正确的是（ ）。",
+      "options": [
+        "$A$ 一定可对角化",
+        "属于不同特征值的特征向量正交",
+        "$A$ 的特征值一定都是非负实数",
+        "存在正交矩阵 $P$ 使 $P^TAP$ 为对角矩阵"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "实对称矩阵的特征值都是实数，但不一定是非负实数；例如 $\\operatorname{diag}(-1,2)$ 是实对称矩阵，有负特征值。其余三项都是实对称矩阵的正确性质。"
+    },
+    {
+      "id": "ch05-s4-kp2-02",
+      "chapter": 5,
+      "section": 4,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设实对称矩阵 $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$，则存在正交矩阵 $P$ 使 $P^TAP=$（ ）。",
+      "options": [
+        "$\\operatorname{diag}(1,1)$",
+        "$\\operatorname{diag}(3,1)$",
+        "$\\operatorname{diag}(2,2)$",
+        "$\\operatorname{diag}(1,3)$（一定按升序排列）"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "$A$ 的特征值为 $3,1$，且 $A$ 实对称，故存在正交矩阵 $P$ 使 $P^TAP=\\operatorname{diag}(3,1)$（对角元为特征值）。"
+    },
+    {
+      "id": "ch05-s5-kp1-01",
+      "chapter": 5,
+      "section": 5,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "二次型 $f=2x_1x_2$ 的矩阵为（ ）。",
+      "options": [
+        "$\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}$",
+        "$\\begin{pmatrix}0&2\\\\2&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "交叉项系数 $2$ 平分到对称位置：$a_{12}=a_{21}=1$，平方项系数为 $0$，故矩阵为 $\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$。"
+    },
+    {
+      "id": "ch05-s5-kp1-02",
+      "chapter": 5,
+      "section": 5,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "二次型 $f=x_1^2+4x_1x_2+3x_2^2$ 的矩阵中 $(1,2)$ 元为 ____。",
+      "answer": [
+        "2"
+      ],
+      "explanation": "$f$ 的矩阵 $A$ 满足 $a_{12}=a_{21}=\\frac{4}{2}=2$，$a_{11}=1,a_{22}=3$。"
+    },
+    {
+      "id": "ch05-s5-kp2-01",
+      "chapter": 5,
+      "section": 5,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "用正交变换 $x=Py$ 把二次型 $f=x^TAx$ 化为标准形后，标准形中平方项的系数是（ ）。",
+      "options": [
+        "$A$ 的主对角元",
+        "$A$ 的特征值",
+        "$1,2,\\dots,n$",
+        "任意取定的正数"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "$P^TAP=\\Lambda$ 的对角元是 $A$ 的特征值，因此标准形系数为 $A$ 的特征值。"
+    },
+    {
+      "id": "ch05-s5-kp2-02",
+      "chapter": 5,
+      "section": 5,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "二次型 $f=2x_1^2+2x_2^2+2x_1x_2$ 经正交变换化得的标准形为（ ）。",
+      "options": [
+        "$3y_1^2+y_2^2$",
+        "$y_1^2+y_2^2$",
+        "$2y_1^2+2y_2^2$",
+        "$3y_1^2+3y_2^2$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "矩阵 $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$ 的特征值为 $3,1$，故标准形为 $3y_1^2+y_2^2$。"
+    },
+    {
+      "id": "ch05-s5-kp2-03",
+      "chapter": 5,
+      "section": 5,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "二次型 $f=2x_1^2+2x_2^2+2x_1x_2$ 的秩为 ____。",
+      "answer": [
+        "2"
+      ],
+      "explanation": "矩阵 $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$，$|A|=3\\ne0$，故 $R(A)=2$，二次型的秩为 $2$。"
+    },
+    {
+      "id": "ch05-s6-kp1-01",
+      "chapter": 5,
+      "section": 6,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "配方：$x_1^2+4x_1x_2+5x_2^2=(x_1+2x_2)^2+$ ____ $x_2^2$。",
+      "answer": [
+        "1"
+      ],
+      "explanation": "$(x_1+2x_2)^2=x_1^2+4x_1x_2+4x_2^2$，原式与之相差 $x_2^2$，故填 $1$。"
+    },
+    {
+      "id": "ch05-s6-kp1-02",
+      "chapter": 5,
+      "section": 6,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "把 $f=x_1^2+2x_2^2+3x_3^2+4x_1x_2$ 配方为 $y_1^2+a y_2^2+3y_3^2$（其中 $y_1=x_1+2x_2$），则 $a=$ ____。",
+      "answer": [
+        "-2"
+      ],
+      "explanation": "$f=(x_1+2x_2)^2-4x_2^2+2x_2^2+3x_3^2=y_1^2-2y_2^2+3y_3^2$，故 $a=-2$。"
+    },
+    {
+      "id": "ch05-s6-kp2-01",
+      "chapter": 5,
+      "section": 6,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "当二次型没有平方项、只有交叉项时，配方法的第一步常作代换 $x_i=y_i+y_j$，$x_j=y_i-y_j$，其目的是（ ）。",
+      "options": [
+        "消去变量 $x_i$",
+        "产生平方项，便于后续配方",
+        "把二次型变成零",
+        "使变换矩阵成为正交矩阵"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "$x_ix_j=(y_i+y_j)(y_i-y_j)=y_i^2-y_j^2$，从而产生平方项，之后可按含平方项的方法继续配方。"
+    },
+    {
+      "id": "ch05-s6-kp2-02",
+      "chapter": 5,
+      "section": 6,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "二次型 $f=2x_1x_2$ 经代换 $x_1=y_1+y_2$，$x_2=y_1-y_2$ 化为标准形 $2y_1^2+a y_2^2$，则 $a=$ ____。",
+      "answer": [
+        "-2"
+      ],
+      "explanation": "$2x_1x_2=2(y_1+y_2)(y_1-y_2)=2y_1^2-2y_2^2$，故 $a=-2$。"
+    },
+    {
+      "id": "ch05-s6-kp3-01",
+      "chapter": 5,
+      "section": 6,
+      "kp": 3,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "用配方法化二次型为标准形时，得到的线性变换（ ）。",
+      "options": [
+        "一定是正交变换",
+        "是可逆线性变换，但不一定是正交变换",
+        "可能不可逆",
+        "一定是单位变换"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "配方法所作的代换是可逆线性变换（三角或 $x_i=y_i+y_j,x_j=y_i-y_j$ 型，行列式非零），因此保持秩与惯性指数，但不一定是正交变换。"
+    },
+    {
+      "id": "ch05-s7-kp1-01",
+      "chapter": 5,
+      "section": 7,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "若 $A$ 为正定矩阵，则 $A$ 的特征值（ ）。",
+      "options": [
+        "全为 $0$",
+        "全为非负数",
+        "全为正数",
+        "可以有正有负"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "正定 $\\iff$ 标准形系数（即特征值）全为正。"
+    },
+    {
+      "id": "ch05-s7-kp1-02",
+      "chapter": 5,
+      "section": 7,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $A$ 为正定矩阵，则下列结论正确的是（ ）。",
+      "options": [
+        "$A$ 的主对角元全为正",
+        "$A$ 的行列式可以为负",
+        "$A$ 一定有特征值 $0$",
+        "$A$ 一定是对角矩阵"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "正定矩阵的必要条件：主对角元全为正（取 $x=e_i$ 得 $a_{ii}=e_i^TAe_i>0$）；另外 $|A|>0$、特征值全正、一定可逆。"
+    },
+    {
+      "id": "ch05-s7-kp2-01",
+      "chapter": 5,
+      "section": 7,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "$n$ 阶实对称矩阵 $A$ 正定的充要条件是（ ）。",
+      "options": [
+        "$A$ 的各阶顺序主子式全为正",
+        "$|A|>0$",
+        "主对角元全为正",
+        "$R(A)=n$"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Sylvester 判别法：实对称矩阵正定 $\\iff$ 各阶顺序主子式全大于 $0$。"
+    },
+    {
+      "id": "ch05-s7-kp2-02",
+      "chapter": 5,
+      "section": 7,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "二次型 $f=x_1^2+2x_2^2+2tx_1x_2$ 正定当且仅当 $t^2<$ ____。",
+      "answer": [
+        "2"
+      ],
+      "explanation": "矩阵 $\\begin{pmatrix}1&t\\\\t&2\\end{pmatrix}$ 正定 $\\iff 1>0$ 且 $2-t^2>0$，即 $t^2<2$。"
+    },
+    {
+      "id": "ch05-s7-kp2-03",
+      "chapter": 5,
+      "section": 7,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "下列矩阵中，不是正定矩阵的是（ ）。",
+      "options": [
+        "$\\begin{pmatrix}1&0\\\\0&2\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&0\\\\0&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "$\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$ 的一阶顺序主子式为 $1>0$，但二阶顺序主子式 $|A|=1-4=-3<0$，故不正定；其余矩阵均正定。"
+    }
+  ]
+}

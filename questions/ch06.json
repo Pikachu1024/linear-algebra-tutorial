@@ -1,0 +1,484 @@
+{
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "ch06-s1-kp1-01",
+      "chapter": 6,
+      "section": 1,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "下列集合按通常的加法与数乘运算，不构成线性空间的是（　）。",
+      "options": [
+        "全体 $n$ 阶实矩阵",
+        "次数不超过 $n$ 的实系数多项式（含零多项式）",
+        "次数恰好等于 $n$ 的实系数多项式全体",
+        "齐次线性方程组 $Ax=0$ 的解集"
+      ],
+      "answer": [2],
+      "explanation": "次数恰好为 $n$ 的多项式相加或数乘可能降次，甚至变为零多项式，所得结果不再属于该集合，运算不封闭；其余三项都满足线性空间的八条运算律。"
+    },
+    {
+      "id": "ch06-s1-kp1-02",
+      "chapter": 6,
+      "section": 1,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $V$ 是线性空间，$\\alpha\\in V$，$0$ 表示零元素，则 $0\\alpha=$（　）。",
+      "options": [
+        "$0$",
+        "$\\alpha$",
+        "$-\\alpha$",
+        "$-1$"
+      ],
+      "answer": [0],
+      "explanation": "由数乘运算律，$0\\alpha=(0+0)\\alpha=0\\alpha+0\\alpha$，两边加上 $0\\alpha$ 的负元素得 $0\\alpha=0$（零元素）。"
+    },
+    {
+      "id": "ch06-s1-kp1-03",
+      "chapter": 6,
+      "section": 1,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "多项式空间 $P_3[x]=\\{a_0+a_1x+a_2x^2+a_3x^3\\mid a_i\\in\\mathbb R\\}$ 的维数为 ____。",
+      "answer": ["4"],
+      "explanation": "$1,x,x^2,x^3$ 线性无关且能表示任意次数不超过 $3$ 的多项式，故它们构成一个基，维数为 $4$。"
+    },
+    {
+      "id": "ch06-s1-kp2-01",
+      "chapter": 6,
+      "section": 1,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "下列 $\\mathbb R^3$ 的子集中，构成 $\\mathbb R^3$ 的子空间的是（　）。",
+      "options": [
+        "$\\{(x_1,x_2,x_3)^T\\mid x_1+x_2+x_3=1\\}$",
+        "$\\{(x_1,x_2,x_3)^T\\mid x_1=x_2=x_3\\}$",
+        "$\\{(x_1,x_2,x_3)^T\\mid x_1x_2=0\\}$",
+        "$\\{(x_1,x_2,x_3)^T\\mid x_1=1\\}$"
+      ],
+      "answer": [1],
+      "explanation": "$\\{(t,t,t)^T\\mid t\\in\\mathbb R\\}$ 对加法和数乘都封闭，是子空间。含 $x_1=1$ 或 $x_1+x_2+x_3=1$ 的集合不含零向量；$x_1x_2=0$ 对加法不封闭，如 $(1,0,0)^T+(0,1,0)^T=(1,1,0)^T$ 不在集合中。"
+    },
+    {
+      "id": "ch06-s1-kp2-02",
+      "chapter": 6,
+      "section": 1,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $Ax=b$ 是非齐次线性方程组（$b\\ne0$），则其解集不是 $\\mathbb R^n$ 的子空间，最直接的原因是（　）。",
+      "options": [
+        "解集不含零向量，且对加法和数乘不封闭",
+        "解集中向量个数不是无穷多个",
+        "子空间必须是空集",
+        "线性方程组的解只能用矩阵表示"
+      ],
+      "answer": [0],
+      "explanation": "非齐次方程组的解集不含零向量；两个解之和也不再是解，因此对加法不封闭，不能构成子空间。"
+    },
+    {
+      "id": "ch06-s1-kp2-03",
+      "chapter": 6,
+      "section": 1,
+      "kp": 2,
+      "type": "multi",
+      "difficulty": 2,
+      "stem": "下列 $\\mathbb R^2$ 的子集中，是 $\\mathbb R^2$ 的子空间的有（　）。",
+      "options": [
+        "$\\{(x,0)^T\\mid x\\in\\mathbb R\\}$",
+        "$\\{(0,y)^T\\mid y\\in\\mathbb R\\}$",
+        "$\\{(x,1)^T\\mid x\\in\\mathbb R\\}$",
+        "$\\{(x,x^2)^T\\mid x\\in\\mathbb R\\}$"
+      ],
+      "answer": [0, 1],
+      "explanation": "前两个集合分别对应 $x$ 轴和 $y$ 轴，对加法、数乘封闭，都是子空间；第三个不含零向量；第四个不封闭，如 $(1,1)^T+(2,4)^T=(3,5)^T$ 不在集合中。"
+    },
+    {
+      "id": "ch06-s2-kp1-01",
+      "chapter": 6,
+      "section": 2,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "全体 $2\\times3$ 实矩阵构成的线性空间 $M_{2\\times3}(\\mathbb R)$ 的维数是（　）。",
+      "options": [
+        "$2$",
+        "$3$",
+        "$5$",
+        "$6$"
+      ],
+      "answer": [3],
+      "explanation": "矩阵单位 $E_{ij}$（$i=1,2$，$j=1,2,3$）共 $2\\times3=6$ 个，线性无关且可表示任意 $2\\times3$ 矩阵，构成基，故维数为 $6$。"
+    },
+    {
+      "id": "ch06-s2-kp1-02",
+      "chapter": 6,
+      "section": 2,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "多项式空间 $P_4[x]$（次数不超过 $4$ 的实系数多项式全体）的维数为 ____。",
+      "answer": ["5"],
+      "explanation": "基为 $1,x,x^2,x^3,x^4$，共 $5$ 个向量，故维数为 $5$。"
+    },
+    {
+      "id": "ch06-s2-kp1-03",
+      "chapter": 6,
+      "section": 2,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $A$ 是 $m\\times n$ 矩阵，$R(A)=r$，则齐次线性方程组 $Ax=0$ 的解空间的维数是（　）。",
+      "options": [
+        "$n$",
+        "$m-r$",
+        "$n-r$",
+        "$r$"
+      ],
+      "answer": [2],
+      "explanation": "解空间的一个基是基础解系，基础解系含 $n-r$ 个线性无关的解向量，故解空间维数为 $n-r$。"
+    },
+    {
+      "id": "ch06-s2-kp2-01",
+      "chapter": 6,
+      "section": 2,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "在 $P_2[x]$ 中取基 $\\alpha_1=1,\\alpha_2=x,\\alpha_3=x^2$，则 $p(x)=2-3x+x^2$ 在该基下的坐标是（　）。",
+      "options": [
+        "$(2,-3,1)^T$",
+        "$(1,-3,2)^T$",
+        "$(2,3,1)^T$",
+        "$(-3,2,1)^T$"
+      ],
+      "answer": [0],
+      "explanation": "$p(x)=2\\alpha_1-3\\alpha_2+\\alpha_3$，按基向量顺序读出系数，坐标为 $(2,-3,1)^T$。"
+    },
+    {
+      "id": "ch06-s2-kp2-02",
+      "chapter": 6,
+      "section": 2,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "在 $P_1[x]$ 中取基 $\\beta_1=1,\\beta_2=1+x$，则 $p(x)=3+2x$ 在基 $\\beta_1,\\beta_2$ 下的第二个坐标（即 $\\beta_2$ 的系数）为 ____。",
+      "answer": ["2"],
+      "explanation": "设 $3+2x=a\\cdot1+b(1+x)=(a+b)+bx$，比较系数得 $b=2$，$a=1$，故坐标为 $(1,2)^T$，第二个坐标为 $2$。"
+    },
+    {
+      "id": "ch06-s2-kp2-03",
+      "chapter": 6,
+      "section": 2,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "关于 $n$ 维线性空间 $V_n$ 与 $\\mathbb R^n$ 的同构，下列说法正确的是（　）。",
+      "options": [
+        "在 $V_n$ 中取定一个基后，映射 $\\alpha=\\sum_{i=1}^n x_i\\alpha_i\\mapsto(x_1,\\dots,x_n)^T$ 是保持线性运算的一一对应",
+        "同构一定保持向量的内积与长度",
+        "$V_n$ 与 $\\mathbb R^n$ 同构必须先在 $V_n$ 中定义内积",
+        "同构只要求两个空间维数不同但元素个数相同"
+      ],
+      "answer": [0],
+      "explanation": "取定基后，坐标映射是线性双射，即同构；同构只保持线性运算，一般线性空间没有内积概念；同构的有限维空间维数必须相等。"
+    },
+    {
+      "id": "ch06-s3-kp1-01",
+      "chapter": 6,
+      "section": 3,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "在 $\\mathbb R^2$ 中取标准基 $\\alpha_1=(1,0)^T,\\alpha_2=(0,1)^T$，新基 $\\beta_1=(1,1)^T,\\beta_2=(1,-1)^T$，则由基 $\\alpha$ 到基 $\\beta$ 的过渡矩阵 $P$ 为（　）。",
+      "options": [
+        "$\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1\\\\-1&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1&1\\\\1&1\\end{pmatrix}$"
+      ],
+      "answer": [0],
+      "explanation": "$\\beta_1=1\\alpha_1+1\\alpha_2$，$\\beta_2=1\\alpha_1-1\\alpha_2$，把坐标按列排成矩阵，得 $P=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$。"
+    },
+    {
+      "id": "ch06-s3-kp1-02",
+      "chapter": 6,
+      "section": 3,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "在 $\\mathbb R^3$ 的标准基 $e_1,e_2,e_3$ 下，取新基 $\\beta_1=e_1+e_2,\\ \\beta_2=e_2+e_3,\\ \\beta_3=e_3$，则由标准基到基 $\\beta$ 的过渡矩阵 $P$ 的行列式 $|P|=$ ____。",
+      "answer": ["1"],
+      "explanation": "按列写出 $\\beta_1,\\beta_2,\\beta_3$ 的坐标：$P=\\begin{pmatrix}1&0&0\\\\1&1&0\\\\0&1&1\\end{pmatrix}$，$|P|=1$（下三角），且 $P$ 可逆，符合过渡矩阵的性质。"
+    },
+    {
+      "id": "ch06-s3-kp1-03",
+      "chapter": 6,
+      "section": 3,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $P$ 是由基 $\\alpha_1,\\dots,\\alpha_n$ 到基 $\\beta_1,\\dots,\\beta_n$ 的过渡矩阵，则（　）。",
+      "options": [
+        "$P$ 一定可逆",
+        "$P$ 一定是零矩阵",
+        "$P$ 一定是对称矩阵",
+        "$P$ 一定不可逆"
+      ],
+      "answer": [0],
+      "explanation": "两组基都线性无关，由 $(\\beta_1,\\dots,\\beta_n)=(\\alpha_1,\\dots,\\alpha_n)P$ 可推出 $P$ 可逆；$P$ 不一定对称。"
+    },
+    {
+      "id": "ch06-s3-kp2-01",
+      "chapter": 6,
+      "section": 3,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "延续上题：$P=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$，向量 $\\alpha=(3,5)^T$（标准基下坐标），则 $\\alpha$ 在新基 $\\beta_1,\\beta_2$ 下的坐标为（　）。",
+      "options": [
+        "$(4,-1)^T$",
+        "$(-1,4)^T$",
+        "$(4,1)^T$",
+        "$(1,4)^T$"
+      ],
+      "answer": [0],
+      "explanation": "$P^{-1}=\\frac12\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$，新坐标 $y=P^{-1}x=\\frac12\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}\\begin{pmatrix}3\\\\5\\end{pmatrix}=(4,-1)^T$。验证：$4\\beta_1-\\beta_2=(3,5)^T$。"
+    },
+    {
+      "id": "ch06-s3-kp2-02",
+      "chapter": 6,
+      "section": 3,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设基变换为 $(\\beta_1,\\dots,\\beta_n)=(\\alpha_1,\\dots,\\alpha_n)P$，向量在旧基 $\\alpha$ 下的坐标为 $x$，在新基 $\\beta$ 下的坐标为 $y$，则坐标变换公式为（　）。",
+      "options": [
+        "$x=Py$",
+        "$y=Px$",
+        "$x=P^{-1}y$",
+        "$y=P^T x$"
+      ],
+      "answer": [0],
+      "explanation": "由 $\\alpha=(\\alpha_1,\\dots,\\alpha_n)x=(\\beta_1,\\dots,\\beta_n)y=(\\alpha_1,\\dots,\\alpha_n)Py$，得 $x=Py$，即旧坐标等于过渡矩阵乘新坐标，$y=P^{-1}x$。"
+    },
+    {
+      "id": "ch06-s3-kp2-03",
+      "chapter": 6,
+      "section": 3,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "设旧基 $\\alpha_1,\\alpha_2$ 到新基 $\\beta_1,\\beta_2$ 的过渡矩阵 $P=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$，向量 $\\alpha$ 在旧基下坐标为 $(3,5)^T$，则它在新基下的第一个坐标 $y_1=$ ____。",
+      "answer": ["4"],
+      "explanation": "$y=P^{-1}x=\\frac12\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}\\begin{pmatrix}3\\\\5\\end{pmatrix}=(4,-1)^T$，故 $y_1=4$。"
+    },
+    {
+      "id": "ch06-s4-kp1-01",
+      "chapter": 6,
+      "section": 4,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "下列映射中，不是 $\\mathbb R^2$ 上的线性变换的是（　）。",
+      "options": [
+        "$T(x,y)=(x+y,\\ 2x)$",
+        "$T(x,y)=(x+1,\\ y)$",
+        "$T(x,y)=(2x,\\ 0)$",
+        "$T(x,y)=(y,\\ x)$"
+      ],
+      "answer": [1],
+      "explanation": "$T(x,y)=(x+1,y)$ 满足 $T(0,0)=(1,0)\\ne(0,0)$，不保持加法和数乘（是平移，不是线性变换）；其余三个都是线性变换。"
+    },
+    {
+      "id": "ch06-s4-kp1-02",
+      "chapter": 6,
+      "section": 4,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 1,
+      "stem": "设 $T$ 是线性空间 $V$ 上的线性变换，则 $T(0)=$（　）。",
+      "options": [
+        "$0$",
+        "$T(\\alpha)$",
+        "$\\alpha$",
+        "不确定"
+      ],
+      "answer": [0],
+      "explanation": "由 $T(0)=T(0\\cdot0)=0\\cdot T(0)=0$，线性变换一定把零向量映成零向量。"
+    },
+    {
+      "id": "ch06-s4-kp1-03",
+      "chapter": 6,
+      "section": 4,
+      "kp": 1,
+      "type": "multi",
+      "difficulty": 2,
+      "stem": "下列映射中，是 $\\mathbb R^2$ 上线性变换的有（　）。",
+      "options": [
+        "$T(x,y)=(x+y,\\ x-y)$",
+        "$T(x,y)=(xy,\\ 0)$",
+        "$T(x,y)=(2x,\\ 3y)$",
+        "$T(x,y)=(x^2,\\ y)$"
+      ],
+      "answer": [0, 2],
+      "explanation": "第一个和第三个各分量都是 $x,y$ 的一次齐次式，满足加法与数乘；第二个和第四个是非线性的（$T(2x)=4T(x)$ 等），不是线性变换。"
+    },
+    {
+      "id": "ch06-s4-kp2-01",
+      "chapter": 6,
+      "section": 4,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $T:\\mathbb R^3\\to\\mathbb R^3$ 为投影变换 $T(x,y,z)=(x,y,0)$，则 $T$ 的核 $N_T$ 为（　）。",
+      "options": [
+        "$\\operatorname{span}\\{(0,0,1)^T\\}$",
+        "$\\operatorname{span}\\{(1,0,0)^T,(0,1,0)^T\\}$",
+        "$\\operatorname{span}\\{(1,1,0)^T\\}$",
+        "$\\{0\\}$"
+      ],
+      "answer": [0],
+      "explanation": "$T(x,y,z)=(0,0,0)$ 当且仅当 $x=0,y=0$，$z$ 任意，故核为 $\\{(0,0,z)^T\\}=\\operatorname{span}\\{(0,0,1)^T\\}$。"
+    },
+    {
+      "id": "ch06-s4-kp2-02",
+      "chapter": 6,
+      "section": 4,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $T:\\mathbb R^3\\to\\mathbb R^3$，$T(x,y,z)=(x+y,\\ y+z,\\ x+2y+z)$，则线性变换 $T$ 的秩为（　）。",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "answer": [2],
+      "explanation": "$T$ 在标准基下的矩阵为 $\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&2&1\\end{pmatrix}$，第三行等于第一行加第二行，前两行线性无关，故 $R(A)=2$，$T$ 的秩为 $2$。"
+    },
+    {
+      "id": "ch06-s4-kp2-03",
+      "chapter": 6,
+      "section": 4,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "设 $T:\\mathbb R^3\\to\\mathbb R^3$，$T(x,y,z)=(x+y,\\ y+z,\\ x+2y+z)$，则 $\\dim N_T=$ ____。",
+      "answer": ["1"],
+      "explanation": "$R(T)=2$，由维数定理 $\\dim T(V)+\\dim N_T=3$，得 $\\dim N_T=3-2=1$。（也可解 $x+y=0,\\ y+z=0$，得核为 $\\operatorname{span}\\{(-1,1,-1)^T\\}$。）"
+    },
+    {
+      "id": "ch06-s5-kp1-01",
+      "chapter": 6,
+      "section": 5,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $T:\\mathbb R^2\\to\\mathbb R^2$，$T(x,y)=(x+y,\\ 2x)$，则 $T$ 在标准基 $e_1,e_2$ 下的矩阵为（　）。",
+      "options": [
+        "$\\begin{pmatrix}1&1\\\\2&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&2\\\\1&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&0\\\\1&2\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&0\\\\1&1\\end{pmatrix}$"
+      ],
+      "answer": [0],
+      "explanation": "$T(e_1)=T(1,0)=(1,2)^T$，$T(e_2)=T(0,1)=(1,0)^T$，按列排得 $A=\\begin{pmatrix}1&1\\\\2&0\\end{pmatrix}$。"
+    },
+    {
+      "id": "ch06-s5-kp1-02",
+      "chapter": 6,
+      "section": 5,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设 $T:\\mathbb R^3\\to\\mathbb R^3$ 为投影变换 $T(x,y,z)=(x,y,0)$，则在标准基下 $T$ 的矩阵 $A$ 的秩为（　）。",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "answer": [2],
+      "explanation": "$T(e_1)=e_1,\\ T(e_2)=e_2,\\ T(e_3)=0$，故 $A=\\operatorname{diag}(1,1,0)$，$R(A)=2$，这也等于 $T$ 的秩。"
+    },
+    {
+      "id": "ch06-s5-kp1-03",
+      "chapter": 6,
+      "section": 5,
+      "kp": 1,
+      "type": "fill",
+      "difficulty": 2,
+      "stem": "设 $T:\\mathbb R^2\\to\\mathbb R^2$，$T(x,y)=(y,x)$，则 $T$ 在标准基下的矩阵 $A$ 的所有元素之和 $a_{11}+a_{12}+a_{21}+a_{22}=$ ____。",
+      "answer": ["2"],
+      "explanation": "$T(e_1)=(0,1)^T$，$T(e_2)=(1,0)^T$，所以 $A=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$，元素之和为 $2$。"
+    },
+    {
+      "id": "ch06-s5-kp1-04",
+      "chapter": 6,
+      "section": 5,
+      "kp": 1,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设线性变换 $T$ 在基 $\\alpha_1,\\dots,\\alpha_n$ 下的矩阵为 $A$，向量 $\\alpha$ 在该基下的坐标为 $x$，则 $\\alpha\\in N_T$ 的充要条件是（　）。",
+      "options": [
+        "$Ax=0$",
+        "$Ax=x$",
+        "$xA=0$",
+        "$A^T x=0$"
+      ],
+      "answer": [0],
+      "explanation": "$T(\\alpha)=(\\alpha_1,\\dots,\\alpha_n)Ax$，因此 $T(\\alpha)=0$ 当且仅当坐标 $Ax=0$。核的坐标空间就是齐次方程 $Ax=0$ 的解空间。"
+    },
+    {
+      "id": "ch06-s5-kp2-01",
+      "chapter": 6,
+      "section": 5,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设线性变换 $T$ 在基 $\\alpha_1,\\alpha_2$ 下的矩阵为 $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$，新基 $\\beta_1=\\alpha_1+\\alpha_2$，$\\beta_2=\\alpha_1-\\alpha_2$，则 $T$ 在基 $\\beta_1,\\beta_2$ 下的矩阵 $B$ 为（　）。",
+      "options": [
+        "$\\begin{pmatrix}3&0\\\\0&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&0\\\\0&3\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$",
+        "$\\begin{pmatrix}3&0\\\\0&2\\end{pmatrix}$"
+      ],
+      "answer": [0],
+      "explanation": "过渡矩阵 $P=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$，$B=P^{-1}AP=\\operatorname{diag}(3,1)$。也可直接验证：由 $T\\alpha_1=2\\alpha_1+\\alpha_2$，$T\\alpha_2=\\alpha_1+2\\alpha_2$，得 $T\\beta_1=T\\alpha_1+T\\alpha_2=3\\alpha_1+3\\alpha_2=3\\beta_1$，$T\\beta_2=T\\alpha_1-T\\alpha_2=\\alpha_1-\\alpha_2=\\beta_2$，所以 $B=\\operatorname{diag}(3,1)$。"
+    },
+    {
+      "id": "ch06-s5-kp2-02",
+      "chapter": 6,
+      "section": 5,
+      "kp": 2,
+      "type": "single",
+      "difficulty": 2,
+      "stem": "设基 $\\beta_1,\\dots,\\beta_n$ 与基 $\\alpha_1,\\dots,\\alpha_n$ 满足 $(\\beta_1,\\dots,\\beta_n)=(\\alpha_1,\\dots,\\alpha_n)P$，线性变换 $T$ 在基 $\\alpha$ 下的矩阵为 $A$，在基 $\\beta$ 下的矩阵为 $B$，则（　）。",
+      "options": [
+        "$B=P^{-1}AP$",
+        "$B=PAP^{-1}$",
+        "$B=P^TAP$",
+        "$B=P^{-1}A^TP$"
+      ],
+      "answer": [0],
+      "explanation": "由 $T(\\beta)=\\beta B$ 及 $\\beta=\\alpha P$，得 $\\beta B=T(\\beta)=T(\\alpha P)=T(\\alpha)P=\\alpha AP=\\beta P^{-1}AP$，故 $B=P^{-1}AP$，即同一线性变换在不同基下的矩阵相似。"
+    },
+    {
+      "id": "ch06-s5-kp2-03",
+      "chapter": 6,
+      "section": 5,
+      "kp": 2,
+      "type": "fill",
+      "difficulty": 1,
+      "stem": "设线性变换 $T$ 在两组基下的矩阵分别为 $A$ 与 $B$，若 $R(A)=2$，则 $R(B)=$ ____。",
+      "answer": ["2"],
+      "explanation": "$A$ 与 $B$ 相似，相似矩阵有相同的秩，故 $R(B)=R(A)=2$。"
+    }
+  ]
+}
