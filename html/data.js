@@ -97,7 +97,7 @@ window.COURSE_DATA = {
               "answer": [
                 "9"
               ],
-              "explanation": "按第二行展开：$3\\times(-1)^{2+2}\\begin{vmatrix}2&1\\\\1&2\\end{vmatrix}=3\\times(4-1)=9$。"
+              "explanation": "用对角线法则：含 $a_{21}=0$、$a_{23}=0$ 的项都为 $0$，只剩正号项 $a_{11}a_{22}a_{33}=2\\times3\\times2=12$ 和负号项 $a_{13}a_{22}a_{31}=1\\times3\\times1=3$，所以原式 $=12-3=9$。"
             }
           ],
           "source": "content/ch01/s01.md"
