@@ -62,13 +62,16 @@
 │   ├── style.css
 │   ├── data.js                  # 由 scripts/build.py 自动生成
 │   └── vendor/mathjax/          # 本地内置 MathJax，离线渲染公式
-└── scripts/
-    └── build.py                 # 把 content/ 与 questions/ 构建为 html/data.js
+├── scripts/
+│   └── build.py                 # 把 content/ 与 questions/ 构建为 html/data.js
+└── .github/workflows/pages.yml  # GitHub Actions：构建并部署到 GitHub Pages
 ```
 
 > 教材与习题全解的 PDF 仅本地参考，不纳入公开仓库。
 
 ### 使用 HTML 学习平台
+
+> 在线地址：<https://pikachu1024.github.io/linear-algebra-tutorial/>
 
 1. 生成数据（修改 Markdown 或题库后都要重新执行）：
    ```bash
@@ -87,6 +90,16 @@
    - 学习与答题进度保存在浏览器 `localStorage` 中，可随时重置。
 
 > 公式由随仓库内置的本地 MathJax（`html/vendor/mathjax/`）渲染，无需联网；直接双击 `html/index.html` 或通过本地服务打开都可以正常显示公式。
+
+### 自动部署（GitHub Pages）
+
+推送到 `main` 分支或手动触发 **Actions → Build and deploy to GitHub Pages** 时，工作流会：
+
+1. 运行 `python3 scripts/build.py`，并检查 `html/data.js` 是否与源文件同步；
+2. 将 `html/` 目录上传为 Pages 产物；
+3. 部署到 GitHub Pages。
+
+仓库的 **Settings → Pages → Build and deployment → Source** 需要设置为 **GitHub Actions**。
 
 ### 内容编写约定
 
