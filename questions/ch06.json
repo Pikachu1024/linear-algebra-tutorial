@@ -42,9 +42,9 @@
       "kp": 1,
       "type": "fill",
       "difficulty": 1,
-      "stem": "多项式空间 $P_3[x]=\\{a_0+a_1x+a_2x^2+a_3x^3\\mid a_i\\in\\mathbb R\\}$ 的维数为 ____。",
-      "answer": ["4"],
-      "explanation": "$1,x,x^2,x^3$ 线性无关且能表示任意次数不超过 $3$ 的多项式，故它们构成一个基，维数为 $4$。"
+      "stem": "设 $V$ 是实线性空间，$\\alpha\\in V$ 且 $\\alpha\\ne0$。若 $\\lambda\\alpha=0$，则 $\\lambda=$ ____。",
+      "answer": ["0"],
+      "explanation": "线性空间的基本性质：若 $\\lambda\\alpha=0$，则 $\\lambda=0$ 或 $\\alpha=0$。现在 $\\alpha\\ne0$，所以只能 $\\lambda=0$。"
     },
     {
       "id": "ch06-s1-kp2-01",
@@ -337,13 +337,13 @@
       "difficulty": 2,
       "stem": "设 $T:\\mathbb R^3\\to\\mathbb R^3$ 为投影变换 $T(x,y,z)=(x,y,0)$，则 $T$ 的核 $N_T$ 为（　）。",
       "options": [
-        "$\\operatorname{span}\\{(0,0,1)^T\\}$",
-        "$\\operatorname{span}\\{(1,0,0)^T,(0,1,0)^T\\}$",
-        "$\\operatorname{span}\\{(1,1,0)^T\\}$",
-        "$\\{0\\}$"
+        "$\\{(0,0,z)^T\\mid z\\in\\mathbb R\\}$",
+        "$\\{(x,y,0)^T\\mid x,y\\in\\mathbb R\\}$",
+        "$\\{(t,t,0)^T\\mid t\\in\\mathbb R\\}$",
+        "$\\{(0,0,0)^T\\}$"
       ],
       "answer": [0],
-      "explanation": "$T(x,y,z)=(0,0,0)$ 当且仅当 $x=0,y=0$，$z$ 任意，故核为 $\\{(0,0,z)^T\\}=\\operatorname{span}\\{(0,0,1)^T\\}$。"
+      "explanation": "$T(x,y,z)=(x,y,0)=(0,0,0)$ 当且仅当 $x=0,y=0$，$z$ 任意，所以核为 $\\{(0,0,z)^T\\mid z\\in\\mathbb R\\}$。"
     },
     {
       "id": "ch06-s4-kp2-02",
@@ -360,7 +360,7 @@
         "$3$"
       ],
       "answer": [2],
-      "explanation": "$T$ 在标准基下的矩阵为 $\\begin{pmatrix}1&1&0\\\\0&1&1\\\\1&2&1\\end{pmatrix}$，第三行等于第一行加第二行，前两行线性无关，故 $R(A)=2$，$T$ 的秩为 $2$。"
+      "explanation": "令 $e_1=(1,0,0)^T,e_2=(0,1,0)^T,e_3=(0,0,1)^T$，则 $T(e_1)=(1,0,1)^T$，$T(e_2)=(1,1,2)^T$，$T(e_3)=(0,1,1)^T$。像空间由这三个向量生成，而 $T(e_2)=T(e_1)+T(e_3)$，且 $T(e_1),T(e_3)$ 线性无关，所以像空间的维数为 $2$，即 $T$ 的秩为 $2$。"
     },
     {
       "id": "ch06-s4-kp2-03",
@@ -371,7 +371,7 @@
       "difficulty": 2,
       "stem": "设 $T:\\mathbb R^3\\to\\mathbb R^3$，$T(x,y,z)=(x+y,\\ y+z,\\ x+2y+z)$，则 $\\dim N_T=$ ____。",
       "answer": ["1"],
-      "explanation": "$R(T)=2$，由维数定理 $\\dim T(V)+\\dim N_T=3$，得 $\\dim N_T=3-2=1$。（也可解 $x+y=0,\\ y+z=0$，得核为 $\\operatorname{span}\\{(-1,1,-1)^T\\}$。）"
+      "explanation": "$T(e_1)=(1,0,1)^T$，$T(e_2)=(1,1,2)^T$，$T(e_3)=(0,1,1)^T$，且 $T(e_2)=T(e_1)+T(e_3)$，$T(e_1),T(e_3)$ 线性无关，所以 $T$ 的秩为 $2$，即 $\\dim T(\\mathbb R^3)=2$。由维数定理 $\\dim T(V)+\\dim N_T=3$，得 $\\dim N_T=3-2=1$。（也可直接解 $T(x,y,z)=(0,0,0)$：由 $x+y=0$、$y+z=0$ 得 $x=-t,y=t,z=-t$，核为 $\\{t(-1,1,-1)^T\\mid t\\in\\mathbb R\\}$，维数为 $1$。）"
     },
     {
       "id": "ch06-s5-kp1-01",
