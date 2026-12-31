@@ -1,0 +1,43 @@
+name: Build and deploy to Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build tutorial data
+        run: python3 scripts/build.py
+
+      - name: Check generated html/data.js is up to date
+        run: |
+          if ! git diff --exit-code -- html/data.js; then
+            echo "::error::html/data.js is out of date. Run 'python3 scripts/build.py' and commit the result."
+            exit 1
+          fi
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy html --project-name=linear-algebra-tutorial --branch=main

@@ -64,7 +64,9 @@
 │   └── vendor/mathjax/          # 本地内置 MathJax，离线渲染公式
 ├── scripts/
 │   └── build.py                 # 把 content/ 与 questions/ 构建为 html/data.js
-└── .github/workflows/pages.yml  # GitHub Actions：构建并部署到 GitHub Pages
+└── .github/workflows/
+    ├── pages.yml                # GitHub Actions：构建并部署到 GitHub Pages
+    └── cloudflare-pages.yml     # GitHub Actions：构建并部署到 Cloudflare Pages
 ```
 
 > 教材与习题全解的 PDF 仅本地参考，不纳入公开仓库。
@@ -100,6 +102,18 @@
 3. 部署到 GitHub Pages。
 
 仓库的 **Settings → Pages → Build and deployment → Source** 需要设置为 **GitHub Actions**。
+
+### 自动部署（Cloudflare Pages）
+
+推送到 `main` 分支或手动触发 **Actions → Build and deploy to Cloudflare Pages** 时，工作流会完成同样的构建校验，然后用 Wrangler 把 `html/` 目录直接上传到 Cloudflare Pages 的 `linear-algebra-tutorial` 项目（`main` 分支对应生产环境）。
+
+首次使用前需要：
+
+1. 在 Cloudflare 控制台 **Workers & Pages → Create → Pages → Upload assets** 创建名为 `linear-algebra-tutorial` 的项目（无需连接 Git）；
+2. 在 Cloudflare 控制台创建 API Token，权限为 `Account → Cloudflare Pages → Edit`；
+3. 在仓库 **Settings → Secrets and variables → Actions** 添加两个 Secret：`CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`。
+
+部署后的地址为 `https://linear-algebra-tutorial.pages.dev`（若项目名不同，需同步修改工作流中的 `--project-name`）。
 
 ### 内容编写约定
 
