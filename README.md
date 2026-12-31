@@ -73,7 +73,9 @@
 
 ### 使用 HTML 学习平台
 
-> 在线地址：<https://pikachu1024.github.io/linear-algebra-tutorial/>
+> 在线地址：
+> - Cloudflare Pages：<https://linear-algebra-tutorial.pages.dev/>
+> - GitHub Pages：<https://pikachu1024.github.io/linear-algebra-tutorial/>
 
 1. 生成数据（修改 Markdown 或题库后都要重新执行）：
    ```bash
